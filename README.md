@@ -1,33 +1,188 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Ashutosh Lonkar
-=======================================================================================================================================
+ <div align="center">
 
-Frontend Developer and Data Science
-------------------------------------
+# 👋 Hi, I'm Ashutosh Lonkar
 
-I am a second year student
+### Frontend Developer | Full-Stack Developer | Data Science Enthusiast
 
-Geting strong command on Java and app Dev
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=Frontend+Web+Developer;Building+Modern+Web+Applications;Exploring+Data+Science+%26+AI;Learning+Java+%26+App+Development;Technical+Officer+%40+JIT+ACM;Always+Learning+%7C+Always+Building" />
 
-* 🌍  I'm based in Nagpur , India
-* ✉️  You can contact me at [ashutoahlonklar846@gmail.com](mailto:ashutoahlonklar846@gmail.com)
-* ⚡  Not perfect , but learning new things
+<br />
 
-### Skills
+<img src="https://komarev.com/ghpvc/?username=Ashutosh846&label=PROFILE+VIEWS&style=for-the-badge&color=58A6FF" />
 
+<br />
+
+<img src="https://img.shields.io/badge/Open_to_Learning-Yes-2ea44f?style=flat-square" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **Third-Year B.Tech student at Jhulelal Institute of Technology, Nagpur**, passionate about frontend development, full-stack technologies, and exploring the world of Data Science and AI.
+
+I enjoy building practical applications, creating user-friendly interfaces, and exploring new technologies to solve real-world problems.
+
+- 🎓 Third-Year B.Tech Student — Jhulelal Institute of Technology, Nagpur
+- 💻 Interested in Frontend & Full-Stack Development
+- 📱 Exploring Application Development
+- 📊 Interested in Data Science & Artificial Intelligence
+- 👨‍💻 Technical Officer — JIT ACM Student Chapter
+- 🤝 TnP Coordinator — JIT
+- 🌍 Based in Nagpur, Maharashtra, India
+- 🌱 Always learning and improving
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
 
 <p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" title="C"/></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++"/></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" alt="VS Code" title="VS Code"/></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" title="HTML5"/></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" title="CSS3"/></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" title="React"/></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" title="Angular"/></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" title="NodeJS"/></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" title="Photoshop"/></a>
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css" />
 </p>
 
+### 🎨 Frontend Development
 
-### Socials
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite" />
+</p>
 
-<p align="left"> <a href="https://www.github.com/Ashutosh846" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="Github" title="Github" /> </picture> </a></p>
+### ⚙️ Backend Development
 
-### Badges
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-<b>My GitHub Stats</b>
+### 🗄️ Database
 
-<a href="http://www.github.com/Ashutosh846"><img src="https://github-readme-stats.vercel.app/api?username=Ashutosh846&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&show_icons=true" alt="Ashutosh846's GitHub stats" /></a>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
 
-<a href="https://github.com/Ashutosh846" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutosh846&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+### ☁️ Cloud & Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,gcp,aws,vercel,vscode" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🎓 CampusConnect — Training & Placement Management System
+
+A web-based Training & Placement Management System developed for Jhulelal Institute of Technology to streamline student data management, document verification, placement activities, and administrative workflows.
+
+**Tech:** React · Node.js · Express · MySQL · Prisma
+
+🌐 [Live Website](https://campusconnect.jitnagpur.edu.in/)
+
+### 🛒 Mankarks Traders — B2B E-Commerce Platform
+
+A modern B2B e-commerce frontend designed to provide a smooth shopping experience with responsive layouts and product-focused interfaces.
+
+**Tech:** React · JavaScript · CSS
+
+🌐 [Live Website](https://mt-front-nu.vercel.app/)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+### ⚡ My Coding Statistics
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ashutosh846&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Ashutosh846&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF9D00&currStreakLabel=58A6FF" />
+
+<br/><br/>
+
+
+### 🏆 GitHub Achievements
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ashutosh846&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+
+</div>
+
+---
+
+## 📈 Contribution Calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/58A6FF/Ashutosh846" width="100%" alt="Ashutosh's GitHub Contribution Calendar" />
+
+</div>
+
+## 👨‍💼 Leadership & Contributions
+
+### JIT ACM Student Chapter
+
+**Technical Officer**
+
+Contributing to the technical initiatives of the JIT ACM Student Chapter, supporting technical activities, event execution, student collaboration, and knowledge sharing.
+
+### Training & Placement — JIT
+
+**TnP Coordinator**
+
+Working with the Training & Placement team to support placement-related coordination, student communication, and institutional activities.
+
+### Focus Areas
+
+`Technical Leadership` · `Event Management` · `Technical Workshops` · `Team Collaboration` · `Community Building`
+
+---
+
+## 🎯 Currently Learning
+
+- ☕ Advanced Java Programming
+- 📱 Application Development
+- 📊 Data Science & Machine Learning
+- ☁️ AWS & Google Cloud Platform
+- 🐳 Docker & DevOps
+- 🏗️ Backend Engineering
+- 🚀 Building Scalable Web Applications
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Ashutosh846">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/ashutosh-lonkar-473745361/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:ashutoshlonkar846@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Build. Learn. Explore. Grow.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=450&lines=Code+something+awesome;Keep+experimenting;Keep+growing+every+day" />
+
+**Not perfect, just learning something new every day. 🚀**
+
+⭐ Thanks for visiting my profile!
+
+</div>
