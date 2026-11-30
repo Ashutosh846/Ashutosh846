@@ -86,17 +86,17 @@ A modern B2B e-commerce frontend designed to provide a smooth shopping experienc
 **Tech:** React · JavaScript · CSS
 
 🌐 [Live Website](https://mt-front-nu.vercel.app/)
-
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-### ⚡ My Coding Statistics
+### ⚡ Coding Statistics
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ashutosh846&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ashutosh846&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
 
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutosh846&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/><br/>
 
@@ -104,24 +104,10 @@ A modern B2B e-commerce frontend designed to provide a smooth shopping experienc
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Ashutosh846&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF9D00&currStreakLabel=58A6FF" />
 
-<br/><br/>
-
-
-### 🏆 GitHub Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ashutosh846&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
-
 </div>
 
 ---
 
-## 📈 Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/58A6FF/Ashutosh846" width="100%" alt="Ashutosh's GitHub Contribution Calendar" />
-
-</div>
 
 ## 👨‍💼 Leadership & Contributions
 
